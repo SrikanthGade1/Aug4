@@ -1,0 +1,2 @@
+Status: 201
+Body: {'name': 'Srikanth', 'job': 'Engineer', 'id': '334', 'createdAt': '2025-08-04T14:15:21.578Z'}
